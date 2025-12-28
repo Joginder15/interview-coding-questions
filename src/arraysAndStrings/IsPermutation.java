@@ -12,12 +12,10 @@ public class IsPermutation {
         for (char c : str1.toCharArray()){
             charChount.put(c, charChount.getOrDefault(c, 0) + 1);
         }
-        System.out.printf(charChount.toString());
 
         for (char c : str2.toCharArray()){
             charChount.put(c, charChount.getOrDefault(c, 0) - 1);
         }
-        System.out.printf(charChount.toString());
 
         boolean isPermutation = true;
         if (str1.length() != str2.length()){
